@@ -6,7 +6,7 @@ android-build = "9.5.3"
 androidx-core = "1.19.1"
 androidx-annotation = "1.11.0"
 
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 dokka = "2.3.0"
 jgitver = "0.10.0-rc03"
 ksp = "2.3.14"
