@@ -21,7 +21,7 @@ buildscript {
     dependencies {
         classpath("com.android.tools.build:gradle:9.5.3")
         classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
-        classpath("com.google.devtools.ksp:symbol-processing-gradle-plugin:2.3.14")
+        classpath("com.google.devtools.ksp:symbol-processing-gradle-plugin:2.3.15")
     }
 }
 
